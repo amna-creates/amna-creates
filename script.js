@@ -95,62 +95,30 @@ yearElement.textContent = new Date().getFullYear();
 const contactForm = document.getElementById("contactForm");
 const formMessage = document.getElementById("formMessage");
 
-contactForm.addEventListener("submit", (event) => {
-
+contactForm.addEventListener("submit", async (event) => {
   event.preventDefault();
 
-  const name = document.getElementById("name").value.trim();
-  const email = document.getElementById("email").value.trim();
-  const message = document.getElementById("message").value.trim();
+  formMessage.textContent = "Sending your message...";
 
-  // Basic validation
+  try {
+    const response = await fetch(contactForm.action, {
+      method: "POST",
+      body: new FormData(contactForm),
+      headers: {
+        "Accept": "application/json"
+      }
+    });
 
-  if (!name || !email || !message) {
-
-    formMessage.textContent =
-      "Please complete all fields.";
-
-    return;
-
+    if (response.ok) {
+      formMessage.textContent = "Thank you! Your message has been sent.";
+      contactForm.reset();
+    } else {
+      formMessage.textContent = "Message could not be sent. Please try again.";
+    }
+  } catch (error) {
+    formMessage.textContent = "Something went wrong. Please try again.";
   }
-
-  // Validate email
-
-  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-  if (!emailPattern.test(email)) {
-
-    formMessage.textContent =
-      "Please enter a valid email address.";
-
-    return;
-
-  }
-
-  // Prepare email
-
-  const recipient = "hello@amnacreates.com";
-
-  const subject = encodeURIComponent(
-    `Website Inquiry from ${name}`
-  );
-
-  const body = encodeURIComponent(
-    `Name: ${name}\n` +
-    `Email: ${email}\n\n` +
-    `Message:\n${message}`
-  );
-
-  // Open the visitor's default email application
-
-  formMessage.textContent =
-    "Opening your email application...";
-
-  window.location.href =
-    `mailto:${recipient}?subject=${subject}&body=${body}`;
-
 });
-
 
 // 5. SMOOTH SCROLLING FOR INTERNAL LINKS
 
