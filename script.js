@@ -90,35 +90,6 @@ const yearElement = document.getElementById("year");
 yearElement.textContent = new Date().getFullYear();
 
 
-// 4. CONTACT FORM
-
-const contactForm = document.getElementById("contactForm");
-const formMessage = document.getElementById("formMessage");
-
-contactForm.addEventListener("submit", async (event) => {
-  event.preventDefault();
-
-  formMessage.textContent = "Sending your message...";
-
-  try {
-    const response = await fetch(contactForm.action, {
-      method: "POST",
-      body: new FormData(contactForm),
-      headers: {
-        "Accept": "application/json"
-      }
-    });
-
-    if (response.ok) {
-      formMessage.textContent = "Thank you! Your message has been sent.";
-      contactForm.reset();
-    } else {
-      formMessage.textContent = "Message could not be sent. Please try again.";
-    }
-  } catch (error) {
-    formMessage.textContent = "Something went wrong. Please try again.";
-  }
-});
 
 // 5. SMOOTH SCROLLING FOR INTERNAL LINKS
 
@@ -146,3 +117,16 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
   });
 
 });
+
+// CONTACT FORM
+
+const contactForm = document.querySelector(".contact-form-wrapper form");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", function () {
+    const button = contactForm.querySelector('button[type="submit"]');
+    if (button) {
+      button.textContent = "Sending...";
+    }
+  });
+}
