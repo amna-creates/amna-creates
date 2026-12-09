@@ -1582,3 +1582,65 @@ h2 {
     padding: 28px 24px;
   }
 }
+/* =================================
+   PREMIUM ABOUT FEATURE CARDS
+================================= */
+
+.about-highlights {
+  gap: 28px;
+  margin-top: 90px;
+}
+
+.about-card {
+  position: relative;
+  background: linear-gradient(
+    145deg,
+    #FFFFFF,
+    #F8F5ED
+  );
+  border: 1px solid #E5D8B8;
+  border-top: 3px solid #C6A15B;
+  border-radius: 4px;
+  padding: 38px 30px;
+  min-height: 230px;
+  box-shadow: 0 12px 30px rgba(20, 20, 20, 0.05);
+  transition: all 0.35s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(20, 20, 20, 0.10);
+  border-color: #C6A15B;
+}
+
+.about-card span {
+  display: inline-block;
+  font-family: Georgia, serif;
+  font-size: 2.4rem;
+  color: #C6A15B;
+  margin-bottom: 12px;
+}
+
+.about-card h3 {
+  font-size: 1.3rem;
+  margin: 8px 0 14px;
+  color: #111111;
+}
+
+.about-card p {
+  font-size: 0.88rem;
+  line-height: 1.8;
+  color: #666666;
+  margin: 0;
+}
+
+/* GOLDEN DECORATIVE DETAIL */
+
+.about-card::after {
+  content: "";
+  display: block;
+  width: 35px;
+  height: 2px;
+  background: #C6A15B;
+  margin-top: 22px;
+}
