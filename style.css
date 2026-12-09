@@ -1350,3 +1350,48 @@ h2 {
     color: #D4AF37;
   }
 }
+/* =================================
+   PREMIUM BRAND STRIP
+================================= */
+
+.brand-strip {
+  background: #FFFFFF;
+  color: #0A0A0A;
+  padding: 30px 0;
+  border-top: 1px solid #E8E8E8;
+  border-bottom: 1px solid #D4AF37;
+}
+
+.strip-content {
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.strip-content span {
+  color: #0A0A0A;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  transition: color 0.3s ease;
+}
+
+.strip-content span:nth-child(even) {
+  color: #D4AF37;
+  font-size: 1rem;
+}
+
+.strip-content span:hover {
+  color: #D4AF37;
+}
+
+@media (max-width: 600px) {
+  .strip-content {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .strip-content span {
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+  }
+}
