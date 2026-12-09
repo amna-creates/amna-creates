@@ -1095,3 +1095,207 @@ h2 {
     transform: none;
   }
 }
+/* ABOUT HIGHLIGHT CARDS */
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 45px;
+}
+
+.about-card {
+  padding: 30px;
+  background: #f8f6f1;
+  border: 1px solid #e8e2d7;
+  border-radius: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+.about-card span {
+  color: #b18a45;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.about-card h3 {
+  margin: 16px 0 10px;
+  font-size: 20px;
+  color: #171717;
+}
+
+.about-card p {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .about-highlights {
+    grid-template-columns: 1fr;
+  }
+}
+/* =================================
+   AMNA CREATES - PREMIUM HERO
+   BLACK • WHITE • GOLD
+================================= */
+
+.hero {
+  background: #0A0A0A;
+  color: #FFFFFF;
+  min-height: 690px;
+  padding: 100px 0 80px;
+  border-bottom: 2px solid #D4AF37;
+}
+
+.hero h1 {
+  color: #FFFFFF;
+  font-family: Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -3px;
+}
+
+.hero .gold-text {
+  color: #D4AF37;
+}
+
+.hero .eyebrow {
+  color: #D4AF37;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.hero-tagline {
+  color: #FFFFFF;
+}
+
+.hero-description {
+  color: #D0D0D0;
+  line-height: 1.9;
+}
+
+.hero-note {
+  color: #E5E5E5;
+}
+
+.hero-image-frame {
+  border: 1px solid #D4AF37;
+  border-radius: 4px;
+  box-shadow: 0 15px 45px rgba(212,175,55,0.12);
+}
+
+.hero-image-frame img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.image-overlay {
+  background: linear-gradient(
+    transparent,
+    rgba(0,0,0,0.85)
+  );
+}
+
+.image-overlay span {
+  color: #D4AF37;
+}
+
+.image-overlay h3 {
+  color: #FFFFFF;
+}
+
+.hero .btn-dark {
+  background: #D4AF37;
+  color: #0A0A0A;
+  border-radius: 3px;
+}
+
+.hero .btn-dark:hover {
+  background: #FFFFFF;
+  color: #0A0A0A;
+}
+
+.hero .btn-outline {
+  color: #FFFFFF;
+  border-color: #D4AF37;
+  border-radius: 3px;
+}
+
+.hero .btn-outline:hover {
+  background: #D4AF37;
+  color: #0A0A0A;
+}
+
+.floating-card {
+  border: 1px solid #D4AF37;
+  border-radius: 4px;
+}
+
+.decor-circle {
+  border-color: #D4AF37;
+}
+
+.brand-strip {
+  background: #FFFFFF;
+  color: #0A0A0A;
+}
+
+.brand-strip span:nth-child(even) {
+  color: #D4AF37;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .hero {
+    padding: 65px 0 55px;
+    min-height: auto;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.5rem, 14vw, 5rem);
+    letter-spacing: -2px;
+  }
+
+  .hero-visual {
+    padding: 12px;
+  }
+
+  .hero-image-frame {
+    height: 350px;
+  }
+
+  .floating-card {
+    left: -5px;
+    bottom: 35px;
+  }
+
+  .decor-circle {
+    width: 75px;
+    height: 75px;
+    right: -5px;
+  }
+
+  .hero-buttons {
+    gap: 10px;
+  }
+
+  .brand-strip .strip-content {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+}
