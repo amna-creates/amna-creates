@@ -1299,3 +1299,54 @@ h2 {
   }
 
 }
+/* =================================
+   PREMIUM BLACK & GOLD NAVIGATION
+================================= */
+
+.header {
+  background: rgba(10, 10, 10, 0.96);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.4);
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
+}
+
+.logo {
+  color: #FFFFFF;
+  font-family: Georgia, serif;
+  letter-spacing: 0.5px;
+}
+
+.logo span {
+  color: #D4AF37;
+}
+
+.nav-links a {
+  color: #FFFFFF;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #D4AF37;
+}
+
+.nav-links .nav-contact {
+  background: #D4AF37;
+  color: #0A0A0A;
+  border: 1px solid #D4AF37;
+  border-radius: 3px;
+  padding: 13px 22px;
+}
+
+.nav-links .nav-contact:hover {
+  background: transparent;
+  color: #D4AF37;
+}
+
+.menu-toggle {
+  color: #D4AF37;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    color: #D4AF37;
+  }
+}
