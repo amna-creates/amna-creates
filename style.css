@@ -1442,3 +1442,143 @@ h2 {
     letter-spacing: 2px;
   }
 }
+/* =================================
+   AMNA CREATES - PREMIUM ABOUT
+================================= */
+
+.about {
+  background: #FFFFFF;
+  color: #0A0A0A;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.about-grid {
+  gap: 85px;
+}
+
+.about-image {
+  border: 1px solid #D4AF37;
+  overflow: hidden;
+  box-shadow: 15px 15px 0 rgba(212,175,55,0.12);
+}
+
+.about-image img {
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.about-image:hover img {
+  transform: scale(1.04);
+}
+
+.about-stamp {
+  background: #0A0A0A;
+  color: #D4AF37;
+  border: 1px solid #D4AF37;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.about-content .eyebrow {
+  color: #B08D35;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.about-content h2 {
+  color: #0A0A0A;
+  font-family: Georgia, serif;
+  line-height: 1.2;
+}
+
+.about-content .gold-text {
+  color: #D4AF37;
+}
+
+.about-content p {
+  color: #555555;
+  line-height: 1.9;
+  font-size: 0.96rem;
+}
+
+.text-link {
+  color: #0A0A0A;
+  border-color: #D4AF37;
+  transition: 0.3s ease;
+}
+
+.text-link:hover {
+  color: #D4AF37;
+  letter-spacing: 0.5px;
+}
+
+/* ABOUT HIGHLIGHT CARDS */
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 85px;
+}
+
+.about-card {
+  background: #FAFAF8;
+  border: 1px solid #E8E1D0;
+  border-top: 3px solid #D4AF37;
+  padding: 35px 28px;
+  transition: 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+  border-color: #D4AF37;
+}
+
+.about-card span {
+  color: #D4AF37;
+  font-family: Georgia, serif;
+  font-size: 2rem;
+}
+
+.about-card h3 {
+  color: #0A0A0A;
+  font-family: Georgia, serif;
+  margin: 15px 0 10px;
+}
+
+.about-card p {
+  color: #666666;
+  line-height: 1.8;
+  font-size: 0.9rem;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .about {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .about-image {
+    height: 380px;
+  }
+
+  .about-highlights {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 55px;
+  }
+
+  .about-card {
+    padding: 28px 24px;
+  }
+}
