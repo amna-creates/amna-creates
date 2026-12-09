@@ -1395,3 +1395,50 @@ h2 {
     letter-spacing: 2px;
   }
 }
+/* BRAND STRIP - LUXURY FINISH */
+
+.brand-strip {
+  padding: 38px 0;
+  background: #FFFFFF;
+  border-top: 1px solid #EAEAEA;
+  border-bottom: 2px solid #D4AF37;
+}
+
+.strip-content {
+  justify-content: space-between;
+  gap: 22px;
+}
+
+.strip-content span {
+  color: #0A0A0A;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 3.5px;
+  transition: 0.3s ease;
+}
+
+.strip-content span:nth-child(even) {
+  color: #D4AF37;
+  font-size: 1.3rem;
+}
+
+.strip-content span:hover {
+  color: #D4AF37;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+  .brand-strip {
+    padding: 28px 12px;
+  }
+
+  .strip-content {
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .strip-content span {
+    font-size: 0.68rem;
+    letter-spacing: 2px;
+  }
+}
