@@ -1793,3 +1793,27 @@ h2 {
 .about-card p {
     color: #625D55;
 }
+/* RICH CHAMPAGNE ABOUT THEME */
+
+.about {
+    background: #EDE5D7;
+}
+
+.about-card {
+    background: #F8F3E9;
+    border: 1px solid #D4AF37;
+    border-top: 3px solid #D4AF37;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
+}
+
+.about-card:hover {
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.10);
+}
+
+.about-content p {
+    color: #4F4941;
+}
+
+.about-card p {
+    color: #62594F;
+}
