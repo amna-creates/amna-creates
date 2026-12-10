@@ -2175,3 +2175,40 @@ h2 {
     padding: 28px 22px;
   }
 }
+/* =================================
+   CTA - CHAMPAGNE BEIGE THEME
+================================= */
+
+.cta-section {
+  background: #EDE5D7;
+  color: #0A0A0A;
+  border-top: 1px solid #D4AF37;
+  border-bottom: 1px solid #D4AF37;
+}
+
+.cta-section h2 {
+  color: #0A0A0A;
+  font-family: Georgia, serif;
+}
+
+.cta-section h2 em {
+  color: #B08D45;
+}
+
+.cta-section p {
+  color: #62594F;
+  line-height: 1.9;
+}
+
+.cta-section .btn-gold {
+  background: #0A0A0A;
+  color: #D4AF37;
+  border: 1px solid #D4AF37;
+  transition: all 0.3s ease;
+}
+
+.cta-section .btn-gold:hover {
+  background: #D4AF37;
+  color: #0A0A0A;
+  transform: translateY(-3px);
+}
