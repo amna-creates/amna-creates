@@ -2069,3 +2069,109 @@ h2 {
     grid-template-columns: 1fr;
   }
 }
+/* =================================
+   CONTACT - LUXURY BLACK & GOLD
+================================= */
+
+.contact {
+  background: #0A0A0A;
+  color: #FFFFFF;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.contact .eyebrow {
+  color: #D4AF37;
+  letter-spacing: 3px;
+}
+
+.contact h2 {
+  color: #FFFFFF;
+  font-family: Georgia, serif;
+}
+
+.contact h2 .gold-text {
+  color: #D4AF37;
+}
+
+.contact-info > p {
+  color: #C8C8C8;
+  line-height: 1.9;
+}
+
+.contact-details span {
+  color: #D4AF37;
+}
+
+.contact-details a {
+  color: #FFFFFF;
+  transition: color 0.3s ease;
+}
+
+.contact-details a:hover,
+.social-links a:hover {
+  color: #D4AF37;
+}
+
+.social-links a {
+  color: #FFFFFF;
+  transition: color 0.3s ease;
+}
+
+.contact-form-wrapper {
+  background: #F8F6F1;
+  border: 1px solid #D4AF37;
+  border-radius: 4px;
+  padding: 40px;
+  box-shadow: 0 15px 45px rgba(212,175,55,0.08);
+}
+
+.form-group label {
+  color: #0A0A0A;
+}
+
+.form-group input,
+.form-group textarea {
+  background: #FFFFFF;
+  color: #0A0A0A;
+  border: 1px solid #DED5C4;
+  border-radius: 2px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #D4AF37;
+}
+
+.form-button {
+  background: #D4AF37;
+  color: #0A0A0A;
+  border: 1px solid #D4AF37;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.form-button:hover {
+  background: #0A0A0A;
+  color: #D4AF37;
+}
+
+.form-message {
+  color: #A78642;
+}
+
+@media(max-width:768px) {
+  .contact {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .contact-form-wrapper {
+    padding: 28px 22px;
+  }
+}
